@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9a683caa-5324-4204-b2ca-394ac9d4715b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/main/java/com/example/SpringBootApp/Controller/CountryCompanyController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/main/java/com/example/SpringBootApp/DTOs/CompanyDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/main/java/com/example/SpringBootApp/DTOs/CountryDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/main/java/com/example/SpringBootApp/Entities/Company.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/main/java/com/example/SpringBootApp/Entities/Country.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/main/java/com/example/SpringBootApp/Mappers/CompanyMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/main/java/com/example/SpringBootApp/Mappers/CountryMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/main/java/com/example/SpringBootApp/README.TXT" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/main/java/com/example/SpringBootApp/Services/CountryService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/main/java/com/example/SpringBootApp/SpringBootAppApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/test/java/com/example/SpringBootApp/CompanyMapperTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/test/java/com/example/SpringBootApp/CountryMapperTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringBootApp/src/test/java/com/example/SpringBootApp/SpringBootAppApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/HELP.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/src/main/java/com/eazybytes/springsecsection1/EazyBankBackendApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/src/main/java/com/eazybytes/springsecsection1/controller/WelcomeController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/src/test/java/com/eazybytes/springsecsection1/EazyBankBackendApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/target/classes/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/target/classes/com/eazybytes/springsecsection1/EazyBankBackendApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/target/classes/com/eazybytes/springsecsection1/controller/WelcomeController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringSecurity/springsecsection1/target/test-classes/com/eazybytes/springsecsection1/EazyBankBackendApplicationTests.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2ohZHYH7kvZprlWC2CdvtJQkUwx" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;Spring Boot.AdminServerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.ApiGatewayApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.ApiGetwayApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.DoctorApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.EurekaApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.PatientApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.PaymentApplication.executor&quot;: &quot;Coverage&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;new-name&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/services&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="KtorApplicationConfigurationType" />
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.PatientApplication">
+    <configuration name="AdminServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="adminServer" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.microservices.adminServer.AdminServerApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiGatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="api-gateway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.microservices.apigateway.ApiGatewayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DoctorApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="doctor" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.microservices.doctor.DoctorApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.microservices.doctor.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EurekaApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="eureka" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.microservices.eureka.EurekaApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.microservices.eureka.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PatientApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="patient" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.microservices.patient.PatientApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.microservices.patient.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PaymentApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="payment" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.microservices.payment.PaymentApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.microservices.payment.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.PatientApplication" />
+        <item itemvalue="Spring Boot.EurekaApplication" />
+        <item itemvalue="Spring Boot.DoctorApplication" />
+        <item itemvalue="Spring Boot.PaymentApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-28b599e66164-intellij.indexing.shared.core-IU-242.23726.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-5c90d61e3bab-JavaScript-IU-242.23726.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9a683caa-5324-4204-b2ca-394ac9d4715b" name="Changes" comment="" />
+      <created>1731323680563</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1731323680563</updated>
+      <workItem from="1731323681606" duration="7720000" />
+      <workItem from="1731415194910" duration="6411000" />
+      <workItem from="1731771828041" duration="1052000" />
+      <workItem from="1731798013373" duration="597000" />
+      <workItem from="1731878455187" duration="66000" />
+      <workItem from="1732748531150" duration="336000" />
+      <workItem from="1732821772575" duration="595000" />
+      <workItem from="1735739549673" duration="220000" />
+      <workItem from="1735750962314" duration="403000" />
+      <workItem from="1735751377334" duration="10000" />
+      <workItem from="1735752215553" duration="2966000" />
+      <workItem from="1735926367323" duration="10000" />
+      <workItem from="1736075856709" duration="79000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Microservices$PaymentApplication.ic" NAME="PaymentApplication Coverage Results" MODIFIED="1731420935469" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.microservices.payment.*</FILTER>
+    </SUITE>
+  </component>
+</project>
